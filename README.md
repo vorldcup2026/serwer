@@ -1,0 +1,2 @@
+# serwer
+assalomu alaykum
